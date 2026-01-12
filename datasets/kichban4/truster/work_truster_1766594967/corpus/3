@@ -1,0 +1,5 @@
+Reverted? false 
+ Txn:
+[Sender] 0x68Dd4F5AC792eAaa5e36f4f4e0474E0625dc9024
+   ├─[1] 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a.getBounty()
+   │  └─ ← 0x00

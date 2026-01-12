@@ -1,0 +1,152 @@
+[32m INFO[0m 
+
+ ================ EVM Fuzzer Start ===================
+
+
+[32m INFO[0m Deploying contract: out/TrusterBounty*
+[32m INFO[0m Contract out/TrusterBounty* deployed to: 0x887db5715868498cff494b5dcc8eda6ce5b7652a -> balacne is 0
+[32m INFO[0m Deployed all contracts
+
+[32m INFO[0m [Stats #0] run time: 0h-0m-0s, clients: 1, corpus: 0, objectives: 0, executions: 0, exec/sec: 0.000
+[32m INFO[0m ============= New Corpus Item =============
+[32m INFO[0m Reverted? false 
+ Txn:
+[Sender] 0x68Dd4F5AC792eAaa5e36f4f4e0474E0625dc9024
+   ├─[1] 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a.getBounty()
+   │  └─ ← 0x00
+
+[32m INFO[0m ==========================================
+[32m INFO[0m [Testcase #0] run time: 0h-0m-0s, clients: 1, corpus: 3, objectives: 0, executions: 1, exec/sec: 0.000
+[32m INFO[0m [Stats #0] run time: 0h-0m-0s, clients: 1, corpus: 3, objectives: 0, executions: 1, exec/sec: 0.000
+[32m INFO[0m ============= New Corpus Item =============
+[32m INFO[0m Reverted? true 
+ Txn:
+[Sender] 0x68Dd4F5AC792eAaa5e36f4f4e0474E0625dc9024
+   └─[1] 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a.getBounty{value: 929.4600 ether}()
+
+[32m INFO[0m ==========================================
+[32m INFO[0m [Testcase #0] run time: 0h-0m-0s, clients: 1, corpus: 4, objectives: 0, executions: 3, exec/sec: 0.000
+[32m INFO[0m ============= Coverage Summary =============
+[32m INFO[0m out/TrusterBounty(0x887db5715868498cff494b5dcc8eda6ce5b7652a): 31.57% Instruction Covered, 26.19% Branch Covered
+[32m INFO[0m [Stats #0] run time: 0h-0m-0s, clients: 1, corpus: 4, objectives: 0, executions: 3, exec/sec: 0.000
+[32m INFO[0m ============= New Corpus Item =============
+[32m INFO[0m Reverted? true 
+ Txn:
+[Sender] 0x35c9dfd76bf02107ff4f7128Bd69716612d31dDb
+   └─[1] 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a.setPool(0xe1A425f1AC34A8a441566f93c82dD730639c8510, 0x0000000000000000000000000000000000000000)
+
+[32m INFO[0m ==========================================
+[32m INFO[0m [Testcase #0] run time: 0h-0m-0s, clients: 1, corpus: 5, objectives: 0, executions: 33, exec/sec: 0.000
+[32m INFO[0m [Stats #0] run time: 0h-0m-0s, clients: 1, corpus: 5, objectives: 0, executions: 33, exec/sec: 0.000
+[32m INFO[0m ============= New Corpus Item =============
+[32m INFO[0m Reverted? false 
+ Txn:
+[Sender] 0x35c9dfd76bf02107ff4f7128Bd69716612d31dDb
+   └─[1] 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a.setPool(0x0000000000000000000000000000000000000000, 0xe1A425f1AC34A8a441566f93c82dD730639c8510)
+
+[32m INFO[0m ==========================================
+[32m INFO[0m [Testcase #0] run time: 0h-0m-0s, clients: 1, corpus: 6, objectives: 0, executions: 34, exec/sec: 0.000
+[32m INFO[0m [Stats #0] run time: 0h-0m-0s, clients: 1, corpus: 6, objectives: 0, executions: 34, exec/sec: 0.000
+[32m INFO[0m ============= New Corpus Item =============
+[32m INFO[0m Reverted? false 
+ Txn:
+[Sender] 0x35c9dfd76bf02107ff4f7128Bd69716612d31dDb
+   ├─[1] 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a.setPool(0x0000000000000000000000000000000000000000, 0xe1A425f1AC34A8a441566f93c82dD730639c8510)
+   │  │  └─[3] 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a.call{value: 437}(abi.encodeWithSelector(0x00000000, x35c9dfd76bf02107ff4f7128Bd69716612d31dD))
+
+[32m INFO[0m ==========================================
+[32m INFO[0m [Testcase #0] run time: 0h-0m-0s, clients: 1, corpus: 7, objectives: 0, executions: 35, exec/sec: 0.000
+[32m INFO[0m [Stats #0] run time: 0h-0m-0s, clients: 1, corpus: 7, objectives: 0, executions: 35, exec/sec: 0.000
+[32m INFO[0m ============= New Corpus Item =============
+[32m INFO[0m Reverted? true 
+ Txn:
+[Sender] 0x35c9dfd76bf02107ff4f7128Bd69716612d31dDb
+   ├─[1] 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a.setPool(0x0000000000000000000000000000000000000000, 0xe1A425f1AC34A8a441566f93c82dD730639c8510)
+   │  │  └─[3] 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a.call(0x00000000)
+
+[32m INFO[0m ==========================================
+[32m INFO[0m [Testcase #0] run time: 0h-0m-0s, clients: 1, corpus: 8, objectives: 0, executions: 36, exec/sec: 0.000
+[32m INFO[0m [Stats #0] run time: 0h-0m-0s, clients: 1, corpus: 8, objectives: 0, executions: 36, exec/sec: 0.000
+[32m INFO[0m ============= New Corpus Item =============
+[32m INFO[0m Reverted? true 
+ Txn:
+[Sender] 0x35c9dfd76bf02107ff4f7128Bd69716612d31dDb
+   └─[1] 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a.setPool(0x0000000000000000000000000000000000000000, 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a)
+
+[32m INFO[0m ==========================================
+[32m INFO[0m [Testcase #0] run time: 0h-0m-0s, clients: 1, corpus: 9, objectives: 0, executions: 51, exec/sec: 0.000
+[32m INFO[0m ============= Coverage Summary =============
+[32m INFO[0m out/TrusterBounty(0x887db5715868498cff494b5dcc8eda6ce5b7652a): 40.16% Instruction Covered, 42.86% Branch Covered
+[32m INFO[0m [Stats #0] run time: 0h-0m-0s, clients: 1, corpus: 9, objectives: 0, executions: 51, exec/sec: 0.000
+[32m INFO[0m ============= New Corpus Item =============
+[32m INFO[0m Reverted? false 
+ Txn:
+[Sender] 0x35c9dfd76bf02107ff4f7128Bd69716612d31dDb
+   ├─[1] 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a.setPool(0xe1A425f1AC34A8a441566f93c82dD730639c8510, 0xe1A425f1AC34A8a441566f93c82dD730639c8510)
+   │  │  └─[3] 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a.call(abi.encodeWithSelector(0x00000000, x8EF508Aca04B32Ff3ba5003177cb18BfA6Cd79d))
+[Sender] 0x68Dd4F5AC792eAaa5e36f4f4e0474E0625dc9024
+   └─[1] 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a.getBounty()
+
+[32m INFO[0m ==========================================
+[32m INFO[0m [Testcase #0] run time: 0h-0m-0s, clients: 1, corpus: 10, objectives: 0, executions: 575, exec/sec: 0.000
+[32m INFO[0m [Stats #0] run time: 0h-0m-0s, clients: 1, corpus: 10, objectives: 0, executions: 575, exec/sec: 0.000
+[32m INFO[0m ============= New Corpus Item =============
+[32m INFO[0m Reverted? true 
+ Txn:
+[Sender] 0x35c9dfd76bf02107ff4f7128Bd69716612d31dDb
+   ├─[1] 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a.setPool(0x68Dd4F5AC792eAaa5e36f4f4e0474E0625dc9024, 0x68Dd4F5AC792eAaa5e36f4f4e0474E0625dc9024)
+   │  [Sender] 0x68Dd4F5AC792eAaa5e36f4f4e0474E0625dc9024
+   │  │  ├─[3] 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a.getBounty()
+   │  │  │  │  └─[5] 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a.call(0x00000000)
+
+[32m INFO[0m ==========================================
+[32m INFO[0m [Testcase #0] run time: 0h-0m-0s, clients: 1, corpus: 11, objectives: 0, executions: 587, exec/sec: 0.000
+[32m INFO[0m ============= Coverage Summary =============
+[32m INFO[0m out/TrusterBounty(0x887db5715868498cff494b5dcc8eda6ce5b7652a): 51.52% Instruction Covered, 52.38% Branch Covered
+[32m INFO[0m [Stats #0] run time: 0h-0m-0s, clients: 1, corpus: 11, objectives: 0, executions: 587, exec/sec: 0.000
+[32m INFO[0m ============= New Corpus Item =============
+[32m INFO[0m Reverted? false 
+ Txn:
+[Sender] 0x35c9dfd76bf02107ff4f7128Bd69716612d31dDb
+   ├─[1] 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a.setPool(0x68Dd4F5AC792eAaa5e36f4f4e0474E0625dc9024, 0x68Dd4F5AC792eAaa5e36f4f4e0474E0625dc9024)
+   │  [Sender] 0x68Dd4F5AC792eAaa5e36f4f4e0474E0625dc9024
+   │  │  ├─[3] 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a.getBounty()
+   │  │  │  │  └─[5] 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a.call(0x00000000)
+
+[32m INFO[0m ==========================================
+[32m INFO[0m [Testcase #0] run time: 0h-0m-0s, clients: 1, corpus: 12, objectives: 0, executions: 892, exec/sec: 0.000
+[32m INFO[0m ============= Coverage Summary =============
+[32m INFO[0m out/TrusterBounty(0x887db5715868498cff494b5dcc8eda6ce5b7652a): 57.20% Instruction Covered, 59.52% Branch Covered
+[32m INFO[0m [Stats #0] run time: 0h-0m-0s, clients: 1, corpus: 12, objectives: 0, executions: 892, exec/sec: 0.000
+[32m INFO[0m ============= New Corpus Item =============
+[32m INFO[0m Reverted? false 
+ Txn:
+[Sender] 0x35c9dfd76bf02107ff4f7128Bd69716612d31dDb
+   ├─[1] 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a.setPool(0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a, 0xe1A425f1AC34A8a441566f93c82dD730639c8510)
+   │  │  └─[3] 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a.call{value: 1730.2871 ether}(abi.encodeWithSelector(0x00000000, ru))
+[Sender] 0x68Dd4F5AC792eAaa5e36f4f4e0474E0625dc9024
+   ├─[1] 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a.getBounty()
+   │  │  └─[3] 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a.call{value: 8.2778 ether}(abi.encodeWithSelector(0x00000000, xff0100ffffffffffffffff00000400ff7fffbfffffffff7fffff10fffffffff))
+
+[32m INFO[0m ==========================================
+[32m INFO[0m [Testcase #0] run time: 0h-0m-0s, clients: 1, corpus: 13, objectives: 0, executions: 1386, exec/sec: 0.000
+[32m INFO[0m ============= Coverage Summary =============
+[32m INFO[0m out/TrusterBounty(0x887db5715868498cff494b5dcc8eda6ce5b7652a): 58.52% Instruction Covered, 64.29% Branch Covered
+
+
+
+😊😊 Found vulnerabilities! 
+
+
+================ Description ================
+[Bug]: Invariant "Pool drained!" violated
+[Bug]: Invariant "Bug" violated
+================ Trace ================
+[Sender] 0x35c9dfd76bf02107ff4f7128Bd69716612d31dDb
+   ├─[1] 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a.setPool(0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a, 0xe1A425f1AC34A8a441566f93c82dD730639c8510)
+   │  │  └─[3] 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a.call{value: 1730.2871 ether}(abi.encodeWithSelector(0x00000000, ru))
+[Sender] 0x68Dd4F5AC792eAaa5e36f4f4e0474E0625dc9024
+   ├─[1] 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a.getBounty()
+   │  │  └─[3] 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a.call(abi.encodeWithSelector(0x00000000, xe1A425f1AC34A8a441566f93c82dD730639c851))
+
+

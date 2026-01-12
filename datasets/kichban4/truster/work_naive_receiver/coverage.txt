@@ -1,0 +1,4 @@
+Contract: out/TrusterLenderPool(0x887db5715868498cff494b5dcc8eda6ce5b7652a)
+Instruction Coverage: 201/778 (25.84%) 
+Branch Coverage: 11/44 (25.00%) 
+--------------------------------

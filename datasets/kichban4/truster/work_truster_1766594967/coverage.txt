@@ -1,0 +1,4 @@
+Contract: out/TrusterBounty(0x887db5715868498cff494b5dcc8eda6ce5b7652a)
+Instruction Coverage: 443/757 (58.52%) 
+Branch Coverage: 27/42 (64.29%) 
+--------------------------------

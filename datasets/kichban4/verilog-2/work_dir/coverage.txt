@@ -1,0 +1,8 @@
+Contract: /home/quan/ityfuzz/tests/evm/verilog-2/Bounty(0x887db5715868498cff494b5dcc8eda6ce5b7652a)
+Instruction Coverage: 911/1273 (71.56%) 
+Branch Coverage: 21/46 (45.65%) 
+--------------------------------
+Contract: /home/quan/ityfuzz/tests/evm/verilog-2/WMATICV2(0xda3af9c51f6953988a46c21d43a5152afc7f389d)
+Instruction Coverage: 2168/4416 (49.09%) 
+Branch Coverage: 80/188 (42.55%) 
+--------------------------------

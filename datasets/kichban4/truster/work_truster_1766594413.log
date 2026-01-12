@@ -1,0 +1,144 @@
+[32m INFO[0m 
+
+ ================ EVM Fuzzer Start ===================
+
+
+[32m INFO[0m Deploying contract: out/TrusterLenderPool*
+[32m INFO[0m Contract out/TrusterLenderPool* deployed to: 0x887db5715868498cff494b5dcc8eda6ce5b7652a -> balacne is 0
+[32m INFO[0m Deployed all contracts
+
+[32m INFO[0m [Stats #0] run time: 0h-0m-0s, clients: 1, corpus: 0, objectives: 0, executions: 0, exec/sec: 0.000
+[32m INFO[0m ============= New Corpus Item =============
+[32m INFO[0m Reverted? true 
+ Txn:
+[Sender] 0x68Dd4F5AC792eAaa5e36f4f4e0474E0625dc9024
+   └─[1] 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a.flashLoan(472236.6482 ether, 0x0000000000000000000000000000000000000000, 0x0000000000000000000000000000000000000000, "")
+
+[32m INFO[0m ==========================================
+[32m INFO[0m [Testcase #0] run time: 0h-0m-0s, clients: 1, corpus: 2, objectives: 0, executions: 1, exec/sec: 0.000
+[32m INFO[0m [Stats #0] run time: 0h-0m-0s, clients: 1, corpus: 2, objectives: 0, executions: 1, exec/sec: 0.000
+[32m INFO[0m ============= New Corpus Item =============
+[32m INFO[0m Reverted? true 
+ Txn:
+[Sender] 0x68Dd4F5AC792eAaa5e36f4f4e0474E0625dc9024
+   └─[1] 0x887dB5715868498Cff494b5Dcc8eDA6CE5B7652a.flashLoan{value: 4647.7136 ether}(95904372032092109199548011026835690935193623568123900911098.9438 ether, 0x8EF508Aca04B32Ff3ba5003177cb18BfA6Cd79dd, 0xe1A425f1AC34A8a441566f93c82dD730639c8510, 0x0000000000000000002000ffffff7f5efc639bc1)
+
+[32m INFO[0m ==========================================
+[32m INFO[0m [Testcase #0] run time: 0h-0m-0s, clients: 1, corpus: 3, objectives: 0, executions: 2, exec/sec: 0.000
+[32m INFO[0m ============= Coverage Summary =============
+[32m INFO[0m out/TrusterLenderPool(0x887db5715868498cff494b5dcc8eda6ce5b7652a): 25.84% Instruction Covered, 25.00% Branch Covered
+[32m INFO[0m [Stats #0] run time: 0h-0m-1s, clients: 1, corpus: 3, objectives: 0, executions: 62016, exec/sec: 61.87k
+[32m INFO[0m [Stats #0] run time: 0h-0m-2s, clients: 1, corpus: 3, objectives: 0, executions: 125632, exec/sec: 62.73k
+[32m INFO[0m [Stats #0] run time: 0h-0m-3s, clients: 1, corpus: 3, objectives: 0, executions: 186336, exec/sec: 62.05k
+[32m INFO[0m [Stats #0] run time: 0h-0m-4s, clients: 1, corpus: 3, objectives: 0, executions: 248704, exec/sec: 62.12k
+[32m INFO[0m [Stats #0] run time: 0h-0m-5s, clients: 1, corpus: 3, objectives: 0, executions: 310944, exec/sec: 62.15k
+[32m INFO[0m [Stats #0] run time: 0h-0m-6s, clients: 1, corpus: 3, objectives: 0, executions: 368096, exec/sec: 61.31k
+[32m INFO[0m [Stats #0] run time: 0h-0m-7s, clients: 1, corpus: 3, objectives: 0, executions: 423488, exec/sec: 60.47k
+[32m INFO[0m [Stats #0] run time: 0h-0m-8s, clients: 1, corpus: 3, objectives: 0, executions: 484096, exec/sec: 60.48k
+[32m INFO[0m [Stats #0] run time: 0h-0m-9s, clients: 1, corpus: 3, objectives: 0, executions: 547264, exec/sec: 60.78k
+[32m INFO[0m [Stats #0] run time: 0h-0m-10s, clients: 1, corpus: 3, objectives: 0, executions: 608832, exec/sec: 60.86k
+[32m INFO[0m [Stats #0] run time: 0h-0m-11s, clients: 1, corpus: 3, objectives: 0, executions: 665600, exec/sec: 60.48k
+[32m INFO[0m [Stats #0] run time: 0h-0m-12s, clients: 1, corpus: 3, objectives: 0, executions: 769920, exec/sec: 64.13k
+[32m INFO[0m [Stats #0] run time: 0h-0m-13s, clients: 1, corpus: 3, objectives: 0, executions: 826656, exec/sec: 63.56k
+[32m INFO[0m [Stats #0] run time: 0h-0m-14s, clients: 1, corpus: 3, objectives: 0, executions: 883872, exec/sec: 63.11k
+[32m INFO[0m [Stats #0] run time: 0h-0m-15s, clients: 1, corpus: 3, objectives: 0, executions: 937664, exec/sec: 62.49k
+[32m INFO[0m [Stats #0] run time: 0h-0m-16s, clients: 1, corpus: 3, objectives: 0, executions: 995200, exec/sec: 62.18k
+[32m INFO[0m [Stats #0] run time: 0h-0m-17s, clients: 1, corpus: 3, objectives: 0, executions: 1056896, exec/sec: 62.15k
+[32m INFO[0m [Stats #0] run time: 0h-0m-18s, clients: 1, corpus: 3, objectives: 0, executions: 1119008, exec/sec: 62.14k
+[32m INFO[0m [Stats #0] run time: 0h-0m-19s, clients: 1, corpus: 3, objectives: 0, executions: 1180096, exec/sec: 62.09k
+[32m INFO[0m [Stats #0] run time: 0h-0m-20s, clients: 1, corpus: 3, objectives: 0, executions: 1236544, exec/sec: 61.80k
+[32m INFO[0m [Stats #0] run time: 0h-0m-21s, clients: 1, corpus: 3, objectives: 0, executions: 1296704, exec/sec: 61.73k
+[32m INFO[0m [Stats #0] run time: 0h-0m-22s, clients: 1, corpus: 3, objectives: 0, executions: 1355008, exec/sec: 61.57k
+[32m INFO[0m [Stats #0] run time: 0h-0m-23s, clients: 1, corpus: 3, objectives: 0, executions: 1416480, exec/sec: 61.56k
+[32m INFO[0m [Stats #0] run time: 0h-0m-24s, clients: 1, corpus: 3, objectives: 0, executions: 1478432, exec/sec: 61.58k
+[32m INFO[0m [Stats #0] run time: 0h-0m-25s, clients: 1, corpus: 3, objectives: 0, executions: 1539520, exec/sec: 61.56k
+[32m INFO[0m [Stats #0] run time: 0h-0m-26s, clients: 1, corpus: 3, objectives: 0, executions: 1602272, exec/sec: 61.60k
+[32m INFO[0m [Stats #0] run time: 0h-0m-27s, clients: 1, corpus: 3, objectives: 0, executions: 1661984, exec/sec: 61.53k
+[32m INFO[0m [Stats #0] run time: 0h-0m-28s, clients: 1, corpus: 3, objectives: 0, executions: 1720960, exec/sec: 61.44k
+[32m INFO[0m [Stats #0] run time: 0h-0m-29s, clients: 1, corpus: 3, objectives: 0, executions: 1776864, exec/sec: 61.25k
+[32m INFO[0m [Stats #0] run time: 0h-0m-30s, clients: 1, corpus: 3, objectives: 0, executions: 1825632, exec/sec: 60.83k
+[32m INFO[0m [Stats #0] run time: 0h-0m-31s, clients: 1, corpus: 3, objectives: 0, executions: 1883424, exec/sec: 60.74k
+[32m INFO[0m [Stats #0] run time: 0h-0m-32s, clients: 1, corpus: 3, objectives: 0, executions: 1944832, exec/sec: 60.76k
+[32m INFO[0m [Stats #0] run time: 0h-0m-33s, clients: 1, corpus: 3, objectives: 0, executions: 2008640, exec/sec: 60.85k
+[32m INFO[0m [Stats #0] run time: 0h-0m-34s, clients: 1, corpus: 3, objectives: 0, executions: 2070880, exec/sec: 60.89k
+[32m INFO[0m [Stats #0] run time: 0h-0m-35s, clients: 1, corpus: 3, objectives: 0, executions: 2133920, exec/sec: 60.95k
+[32m INFO[0m [Stats #0] run time: 0h-0m-36s, clients: 1, corpus: 3, objectives: 0, executions: 2196704, exec/sec: 61.00k
+[32m INFO[0m [Stats #0] run time: 0h-0m-37s, clients: 1, corpus: 3, objectives: 0, executions: 2259104, exec/sec: 61.04k
+[32m INFO[0m [Stats #0] run time: 0h-0m-38s, clients: 1, corpus: 3, objectives: 0, executions: 2320384, exec/sec: 61.04k
+[32m INFO[0m [Stats #0] run time: 0h-0m-39s, clients: 1, corpus: 3, objectives: 0, executions: 2382560, exec/sec: 61.07k
+[32m INFO[0m [Stats #0] run time: 0h-0m-40s, clients: 1, corpus: 3, objectives: 0, executions: 2445344, exec/sec: 61.11k
+[32m INFO[0m [Stats #0] run time: 0h-0m-41s, clients: 1, corpus: 3, objectives: 0, executions: 2507712, exec/sec: 61.14k
+[32m INFO[0m [Stats #0] run time: 0h-0m-42s, clients: 1, corpus: 3, objectives: 0, executions: 2568928, exec/sec: 61.14k
+[32m INFO[0m [Stats #0] run time: 0h-0m-43s, clients: 1, corpus: 3, objectives: 0, executions: 2708480, exec/sec: 62.97k
+[32m INFO[0m [Stats #0] run time: 0h-0m-44s, clients: 1, corpus: 3, objectives: 0, executions: 2771904, exec/sec: 62.98k
+[32m INFO[0m [Stats #0] run time: 0h-0m-45s, clients: 1, corpus: 3, objectives: 0, executions: 2835328, exec/sec: 62.99k
+[32m INFO[0m [Stats #0] run time: 0h-0m-46s, clients: 1, corpus: 3, objectives: 0, executions: 2898464, exec/sec: 62.99k
+[32m INFO[0m [Stats #0] run time: 0h-0m-47s, clients: 1, corpus: 3, objectives: 0, executions: 2960192, exec/sec: 62.96k
+[32m INFO[0m [Stats #0] run time: 0h-0m-48s, clients: 1, corpus: 3, objectives: 0, executions: 3023584, exec/sec: 62.97k
+[32m INFO[0m [Stats #0] run time: 0h-0m-49s, clients: 1, corpus: 3, objectives: 0, executions: 3087008, exec/sec: 62.98k
+[32m INFO[0m [Stats #0] run time: 0h-0m-50s, clients: 1, corpus: 3, objectives: 0, executions: 3148672, exec/sec: 62.95k
+[32m INFO[0m [Stats #0] run time: 0h-0m-51s, clients: 1, corpus: 3, objectives: 0, executions: 3204032, exec/sec: 62.80k
+[32m INFO[0m [Stats #0] run time: 0h-0m-52s, clients: 1, corpus: 3, objectives: 0, executions: 3262880, exec/sec: 62.73k
+[32m INFO[0m [Stats #0] run time: 0h-0m-53s, clients: 1, corpus: 3, objectives: 0, executions: 3321152, exec/sec: 62.64k
+[32m INFO[0m [Stats #0] run time: 0h-0m-54s, clients: 1, corpus: 3, objectives: 0, executions: 3379456, exec/sec: 62.56k
+[32m INFO[0m [Stats #0] run time: 0h-0m-55s, clients: 1, corpus: 3, objectives: 0, executions: 3433888, exec/sec: 62.41k
+[32m INFO[0m [Stats #0] run time: 0h-0m-56s, clients: 1, corpus: 3, objectives: 0, executions: 3491584, exec/sec: 62.33k
+[32m INFO[0m [Stats #0] run time: 0h-0m-57s, clients: 1, corpus: 3, objectives: 0, executions: 3550528, exec/sec: 62.27k
+[32m INFO[0m [Stats #0] run time: 0h-0m-58s, clients: 1, corpus: 3, objectives: 0, executions: 3607616, exec/sec: 62.18k
+[32m INFO[0m [Stats #0] run time: 0h-0m-59s, clients: 1, corpus: 3, objectives: 0, executions: 3666208, exec/sec: 62.12k
+[32m INFO[0m [Stats #0] run time: 0h-1m-0s, clients: 1, corpus: 3, objectives: 0, executions: 3725216, exec/sec: 62.07k
+[32m INFO[0m [Stats #0] run time: 0h-1m-1s, clients: 1, corpus: 3, objectives: 0, executions: 3774944, exec/sec: 61.86k
+[32m INFO[0m [Stats #0] run time: 0h-1m-2s, clients: 1, corpus: 3, objectives: 0, executions: 3835808, exec/sec: 61.85k
+[32m INFO[0m [Stats #0] run time: 0h-1m-3s, clients: 1, corpus: 3, objectives: 0, executions: 3894880, exec/sec: 61.80k
+[32m INFO[0m [Stats #0] run time: 0h-1m-4s, clients: 1, corpus: 3, objectives: 0, executions: 3952448, exec/sec: 61.74k
+[32m INFO[0m [Stats #0] run time: 0h-1m-5s, clients: 1, corpus: 3, objectives: 0, executions: 4003616, exec/sec: 61.57k
+[32m INFO[0m [Stats #0] run time: 0h-1m-6s, clients: 1, corpus: 3, objectives: 0, executions: 4049728, exec/sec: 61.34k
+[32m INFO[0m [Stats #0] run time: 0h-1m-7s, clients: 1, corpus: 3, objectives: 0, executions: 4089888, exec/sec: 61.02k
+[32m INFO[0m [Stats #0] run time: 0h-1m-8s, clients: 1, corpus: 3, objectives: 0, executions: 4127072, exec/sec: 60.67k
+[32m INFO[0m [Stats #0] run time: 0h-1m-9s, clients: 1, corpus: 3, objectives: 0, executions: 4171392, exec/sec: 60.44k
+[32m INFO[0m [Stats #0] run time: 0h-1m-10s, clients: 1, corpus: 3, objectives: 0, executions: 4216992, exec/sec: 60.22k
+[32m INFO[0m [Stats #0] run time: 0h-1m-11s, clients: 1, corpus: 3, objectives: 0, executions: 4263648, exec/sec: 60.03k
+[32m INFO[0m [Stats #0] run time: 0h-1m-12s, clients: 1, corpus: 3, objectives: 0, executions: 4302144, exec/sec: 59.73k
+[32m INFO[0m [Stats #0] run time: 0h-1m-13s, clients: 1, corpus: 3, objectives: 0, executions: 4356928, exec/sec: 59.66k
+[32m INFO[0m [Stats #0] run time: 0h-1m-14s, clients: 1, corpus: 3, objectives: 0, executions: 4487488, exec/sec: 60.62k
+[32m INFO[0m [Stats #0] run time: 0h-1m-15s, clients: 1, corpus: 3, objectives: 0, executions: 4549280, exec/sec: 60.64k
+[32m INFO[0m [Stats #0] run time: 0h-1m-16s, clients: 1, corpus: 3, objectives: 0, executions: 4612160, exec/sec: 60.67k
+[32m INFO[0m [Stats #0] run time: 0h-1m-17s, clients: 1, corpus: 3, objectives: 0, executions: 4673824, exec/sec: 60.68k
+[32m INFO[0m [Stats #0] run time: 0h-1m-18s, clients: 1, corpus: 3, objectives: 0, executions: 4734656, exec/sec: 60.68k
+[32m INFO[0m [Stats #0] run time: 0h-1m-19s, clients: 1, corpus: 3, objectives: 0, executions: 4796928, exec/sec: 60.70k
+[32m INFO[0m [Stats #0] run time: 0h-1m-20s, clients: 1, corpus: 3, objectives: 0, executions: 4857504, exec/sec: 60.70k
+[32m INFO[0m [Stats #0] run time: 0h-1m-21s, clients: 1, corpus: 3, objectives: 0, executions: 4917952, exec/sec: 60.70k
+[32m INFO[0m [Stats #0] run time: 0h-1m-22s, clients: 1, corpus: 3, objectives: 0, executions: 4980096, exec/sec: 60.71k
+[32m INFO[0m [Stats #0] run time: 0h-1m-23s, clients: 1, corpus: 3, objectives: 0, executions: 5042080, exec/sec: 60.73k
+[32m INFO[0m [Stats #0] run time: 0h-1m-24s, clients: 1, corpus: 3, objectives: 0, executions: 5103712, exec/sec: 60.74k
+[32m INFO[0m [Stats #0] run time: 0h-1m-25s, clients: 1, corpus: 3, objectives: 0, executions: 5161408, exec/sec: 60.70k
+[32m INFO[0m [Stats #0] run time: 0h-1m-26s, clients: 1, corpus: 3, objectives: 0, executions: 5202976, exec/sec: 60.48k
+[32m INFO[0m [Stats #0] run time: 0h-1m-27s, clients: 1, corpus: 3, objectives: 0, executions: 5248736, exec/sec: 60.31k
+[32m INFO[0m [Stats #0] run time: 0h-1m-28s, clients: 1, corpus: 3, objectives: 0, executions: 5282240, exec/sec: 60.01k
+[32m INFO[0m [Stats #0] run time: 0h-1m-29s, clients: 1, corpus: 3, objectives: 0, executions: 5335808, exec/sec: 59.93k
+[32m INFO[0m [Stats #0] run time: 0h-1m-30s, clients: 1, corpus: 3, objectives: 0, executions: 5389568, exec/sec: 59.87k
+[32m INFO[0m [Stats #0] run time: 0h-1m-31s, clients: 1, corpus: 3, objectives: 0, executions: 5453600, exec/sec: 59.91k
+[32m INFO[0m [Stats #0] run time: 0h-1m-32s, clients: 1, corpus: 3, objectives: 0, executions: 5517120, exec/sec: 59.95k
+[32m INFO[0m [Stats #0] run time: 0h-1m-33s, clients: 1, corpus: 3, objectives: 0, executions: 5578976, exec/sec: 59.97k
+[32m INFO[0m [Stats #0] run time: 0h-1m-34s, clients: 1, corpus: 3, objectives: 0, executions: 5640288, exec/sec: 59.98k
+[32m INFO[0m [Stats #0] run time: 0h-1m-35s, clients: 1, corpus: 3, objectives: 0, executions: 5702048, exec/sec: 60.00k
+[32m INFO[0m [Stats #0] run time: 0h-1m-36s, clients: 1, corpus: 3, objectives: 0, executions: 5762784, exec/sec: 60.01k
+[32m INFO[0m [Stats #0] run time: 0h-1m-37s, clients: 1, corpus: 3, objectives: 0, executions: 5823616, exec/sec: 60.02k
+[32m INFO[0m [Stats #0] run time: 0h-1m-38s, clients: 1, corpus: 3, objectives: 0, executions: 5882400, exec/sec: 60.01k
+[32m INFO[0m [Stats #0] run time: 0h-1m-39s, clients: 1, corpus: 3, objectives: 0, executions: 5943200, exec/sec: 60.01k
+[32m INFO[0m [Stats #0] run time: 0h-1m-40s, clients: 1, corpus: 3, objectives: 0, executions: 6004608, exec/sec: 60.03k
+[32m INFO[0m [Stats #0] run time: 0h-1m-41s, clients: 1, corpus: 3, objectives: 0, executions: 6064448, exec/sec: 60.03k
+[32m INFO[0m [Stats #0] run time: 0h-1m-42s, clients: 1, corpus: 3, objectives: 0, executions: 6123616, exec/sec: 60.02k
+[32m INFO[0m [Stats #0] run time: 0h-1m-43s, clients: 1, corpus: 3, objectives: 0, executions: 6180544, exec/sec: 59.99k
+[32m INFO[0m [Stats #0] run time: 0h-1m-44s, clients: 1, corpus: 3, objectives: 0, executions: 6242048, exec/sec: 60.00k
+[32m INFO[0m [Stats #0] run time: 0h-1m-45s, clients: 1, corpus: 3, objectives: 0, executions: 6303200, exec/sec: 60.01k
+[32m INFO[0m [Stats #0] run time: 0h-1m-46s, clients: 1, corpus: 3, objectives: 0, executions: 6428992, exec/sec: 60.63k
+[32m INFO[0m [Stats #0] run time: 0h-1m-47s, clients: 1, corpus: 3, objectives: 0, executions: 6486688, exec/sec: 60.60k
+[32m INFO[0m [Stats #0] run time: 0h-1m-48s, clients: 1, corpus: 3, objectives: 0, executions: 6548864, exec/sec: 60.62k
+[32m INFO[0m [Stats #0] run time: 0h-1m-49s, clients: 1, corpus: 3, objectives: 0, executions: 6602336, exec/sec: 60.55k
+[32m INFO[0m [Stats #0] run time: 0h-1m-50s, clients: 1, corpus: 3, objectives: 0, executions: 6663520, exec/sec: 60.56k
+[32m INFO[0m [Stats #0] run time: 0h-1m-51s, clients: 1, corpus: 3, objectives: 0, executions: 6725152, exec/sec: 60.57k
+[32m INFO[0m [Stats #0] run time: 0h-1m-52s, clients: 1, corpus: 3, objectives: 0, executions: 6787392, exec/sec: 60.58k
+[32m INFO[0m [Stats #0] run time: 0h-1m-53s, clients: 1, corpus: 3, objectives: 0, executions: 6848672, exec/sec: 60.59k
+[32m INFO[0m [Stats #0] run time: 0h-1m-54s, clients: 1, corpus: 3, objectives: 0, executions: 6910336, exec/sec: 60.60k
+[32m INFO[0m [Stats #0] run time: 0h-1m-55s, clients: 1, corpus: 3, objectives: 0, executions: 6969952, exec/sec: 60.59k
